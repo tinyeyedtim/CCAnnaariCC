@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Merry Christmas!</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Merry Christmas, Anna">
+<meta property="og:description" content="A little something for you. Turn your sound on.">
+<meta property="og:url" content="https://tinyeyedtim.github.io/CCAnnaariCC/">
+<meta property="og:image" content="https://tinyeyedtim.github.io/CCAnnaariCC/art/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e1738">
+<link rel="icon" href="art/kiki.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-label="Judge, Jax and Kiki in the snow, and a snow globe"></canvas>
+
+<section id="title" class="ui">
+  <div id="lights" aria-hidden="true"></div>
+  <h1 id="opening"></h1>
+  <div class="stack" id="menu"></div>
+  <p class="small" id="soundtip">Turn your sound on. This one has a song.</p>
+</section>
+
+<section id="cal" class="ui veil" hidden>
+  <h2>Tap along to the bells</h2>
+  <p>Listen first, then tap the snowflake on every bell. This helps the song and the snow stay together.</p>
+  <button id="calpad" aria-label="Tap here with each bell"><svg viewBox="-50 -50 100 100" aria-hidden="true"><g id="calflake" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none"></g></svg></button>
+  <p id="calmsg" aria-live="polite">Listen...</p>
+  <button class="link" id="calskip">Skip this</button>
+</section>
+
+<div id="count" aria-live="polite"></div>
+<div id="tip" aria-live="polite"></div>
+
+<section id="paused" class="ui veil" hidden><h2>Paused</h2><button class="btn" id="resume">Keep going</button><button class="btn quiet" id="restart" hidden>Start over</button><button class="link" id="quit" hidden>Song List</button></section>
+
+<section id="photo" hidden>
+  <figure id="card"><button id="open" aria-label="See this photo larger"><img id="pic" alt="" draggable="false"></button><figcaption id="cap"></figcaption></figure>
+  <nav id="pnav"><button class="round" id="prev" aria-label="Previous photo">&#8249;</button><span id="dots"></span><button class="round" id="next" aria-label="Next photo">&#8250;</button></nav>
+</section>
+
+<div id="globebar" hidden><p id="invite" aria-live="polite"></p><button class="btn" id="shake">Shake</button><button class="btn quiet" id="motion" hidden>Let me shake my phone</button></div>
+
+<section id="letter" hidden><div id="scroll" tabindex="0" role="region" aria-label="Your letter"><article id="words"></article></div><div id="more" aria-hidden="true">Scroll down<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></div></section>
+
+<nav id="after" class="after" hidden aria-label="See it again"><button class="btn" id="songs">More Songs</button><button id="reread" aria-label="Read the letter again">The letter</button><button id="again" aria-label="Shake through the photos again">The photos</button><button id="replay" aria-label="Play the song again">The song</button></nav>
+
+<div id="hud" hidden><b id="pts">0</b><span id="combo"></span></div>
+
+<section id="list" class="ui" hidden><h2>Song List</h2><div id="tunes" tabindex="-1"></div><button class="link" id="back">Back to the card</button></section>
+
+<div id="result" hidden aria-live="polite"></div>
+<nav id="after2" class="after" hidden aria-label="What next?"><button class="btn" id="tolist">Song List</button><button id="encore">Play it again</button><button id="tocard">Back to the card</button></nav>
+
+<button id="zoom" hidden aria-label="Close the larger photo"><img id="big" alt=""></button>
+
+<button id="pause" class="corner left" hidden aria-label="Pause">&#10074;&#10074;</button>
+<button id="mute" class="corner" aria-label="Turn sound off"></button>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
